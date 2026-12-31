@@ -1,0 +1,322 @@
+Project: My Dream Birthday Party 🎂
+Building a Single-Page Application and Learning Playwright Automation
+I want to build a beginner-friendly but visually attractive single-page web application called My Dream Birthday Party.
+
+This project is part of my AI Engineering learning journey. My ultimate goal is to understand UI automation using Playwright and eventually extend the application into an AI-powered UI Testing Agent.
+
+I am a beginner in Playwright, so please guide me through the implementation step by step. Do not unnecessarily complicate the code or introduce advanced concepts without explaining them.
+
+1. Project Location and Structure
+I already have a parent folder named:
+
+learn_AI
+
+Inside this folder, create a separate project folder:
+
+my-dream-birthday-party
+
+Keep all application files inside this project folder.
+
+Use the following technologies:
+
+HTML5
+
+CSS3
+
+Vanilla JavaScript
+
+Playwright (introduced in later phases)
+
+Do not use React, backend frameworks, databases or unnecessary libraries.
+
+2. Application Requirements
+Create a beautiful, modern and interactive single-page birthday party planner.
+
+The application should look like a real product rather than a basic practice form.
+
+A. Visual Design
+Use a colourful, cheerful birthday theme.
+
+Design preferences:
+
+Modern and clean UI.
+
+Attractive birthday-themed colours.
+
+Soft gradients and subtle shadows.
+
+Rounded cards and buttons.
+
+Beautiful typography.
+
+Responsive layout for desktop and mobile.
+
+Small decorative birthday elements such as balloons, cakes, stars and confetti.
+
+Smooth but subtle animations.
+
+The application should feel fun and engaging.
+
+B. Main Application Sections
+Section 1: Welcome Area
+
+Display:
+
+Heading: Plan My Dream Birthday Party!
+
+A short, engaging subtitle.
+
+Birthday-themed illustrations or decorative elements.
+
+A prominent Start Planning button.
+
+Section 2: Birthday Details Form
+
+Create a form containing:
+
+Birthday person's name.
+
+Birthday date.
+
+Preferred party theme.
+
+Number of guests.
+
+Available budget.
+
+Party location (Home, Restaurant, Outdoor or Other).
+
+Favourite birthday cake flavour.
+
+Use appropriate HTML input types, dropdowns and selection controls.
+
+Section 3: Party Preferences
+
+Allow users to select multiple preferences, such as:
+
+Music and dancing.
+
+Birthday decorations.
+
+Games and activities.
+
+Special birthday cake.
+
+Photography.
+
+Food and refreshments.
+
+Section 4: Generate My Dream Party Button
+
+When the user submits the form:
+
+Validate all required fields.
+
+Display appropriate validation messages.
+
+Do not submit if required information is missing.
+
+Generate a birthday party summary using the entered information.
+
+Display the summary in an attractive result card.
+
+Include a celebratory success message and some confetti animation.
+
+For now, use JavaScript to generate the summary. No actual AI integration is required.
+
+Section 5: Reset Option
+
+Provide a button that allows the user to reset the form and start planning again.
+
+3. Functional Requirements
+The application must be genuinely interactive.
+
+Please ensure:
+
+All form fields accept user input.
+
+Dropdowns and checkboxes work correctly.
+
+Required field validation works.
+
+Date validation prevents invalid past dates.
+
+The Generate button works.
+
+The generated summary displays the correct user-entered information.
+
+Reset functionality works.
+
+The application does not reload unexpectedly during form submission.
+
+No JavaScript errors appear in the browser console.
+
+Do not create buttons that look functional but do nothing.
+
+4. Code Quality Requirements
+Please follow these guidelines:
+
+Keep HTML, CSS and JavaScript in separate files.
+
+Use meaningful IDs and class names.
+
+Write clean and readable code.
+
+Add comments wherever they help a beginner understand the implementation.
+
+Avoid unnecessary abstractions and complicated JavaScript.
+
+Use semantic HTML elements.
+
+Ensure the application is accessible and keyboard-friendly.
+
+5. Expected Project Structure
+Create a structure similar to:
+
+my-dream-birthday-party/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+
+You can add additional files only when genuinely necessary.
+
+6. Running the Application
+I should be able to run the application locally and view it in my browser.
+
+Provide clear instructions for:
+
+Opening the project in VS Code.
+
+Running the application locally.
+
+Accessing it through the browser.
+
+Making changes and seeing those changes.
+
+Make sure the application is fully functional before considering this phase complete.
+
+IMPORTANT: FOLLOW THE THREE-PHASE DEVELOPMENT APPROACH
+This project will be developed in three separate phases.
+
+Do not implement all three phases at once.
+
+PHASE 1: Build the Web Application (CURRENT PHASE)
+Your immediate responsibility is to:
+
+Create the project folder and application files.
+
+Implement the complete single-page birthday planner.
+
+Make sure all UI interactions work.
+
+Run the application locally.
+
+Verify the important functionalities.
+
+Explain the project structure and how the application works.
+
+Give me the exact steps to view and interact with the application.
+
+Once Phase 1 is complete, STOP.
+
+Do not install or configure Playwright yet.
+
+Wait for my confirmation before proceeding.
+
+PHASE 2: Playwright Codegen and Test Case Review
+Only after I confirm that Phase 1 is complete, help me:
+
+Install and configure Playwright.
+
+Understand what Codegen is and how it works.
+
+Launch the application through Playwright Codegen.
+
+Manually interact with the application.
+
+Record browser interactions and generate starter test scripts.
+
+Review the generated test scripts.
+
+Explain each test case in beginner-friendly language.
+
+Identify missing test scenarios.
+
+Improve the generated scripts where necessary.
+
+Potential test scenarios include:
+
+Application loads successfully.
+
+User can enter birthday details.
+
+Required field validation works.
+
+User can select party preferences.
+
+Party summary is generated correctly.
+
+Reset functionality works.
+
+Invalid inputs are handled appropriately.
+
+At the end of Phase 2, STOP and wait for my confirmation.
+
+PHASE 3: Execute Automated Tests and Capture Evidence
+Only after I confirm Phase 2 is complete:
+
+Execute the Playwright test scripts.
+
+Verify which tests pass and fail.
+
+Capture screenshots when tests fail.
+
+Configure screenshots and evidence collection where appropriate.
+
+Generate an HTML test report.
+
+Explain how to interpret the results.
+
+Help me troubleshoot failures.
+
+Run the tests again after fixing issues.
+
+The final outcome should include:
+
+Automated test execution.
+
+Pass/fail status.
+
+Screenshots as evidence.
+
+HTML test report.
+
+A clear explanation of the results.
+
+7. How I Want You to Work With Me
+I am learning these concepts from scratch.
+
+Please follow these instructions throughout the project:
+
+Work phase by phase.
+
+Never jump ahead without my confirmation.
+
+Explain important technical decisions in simple language.
+
+Don't dump large amounts of code without explaining what you're creating.
+
+Prefer practical implementation over unnecessary theory.
+
+If something fails, help me understand why rather than just replacing the code.
+
+Keep the implementation beginner-friendly but professionally structured.
+
+Your first task is to implement Phase 1 only.
+
+Start by examining the current workspace, creating the project folder if necessary, and implementing the My Dream Birthday Party application.
+
+Do not begin Playwright setup until I explicitly ask you to proceed to Phase 2.
+
